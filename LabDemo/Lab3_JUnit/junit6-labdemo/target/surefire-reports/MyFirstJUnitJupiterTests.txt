@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: MyFirstJUnitJupiterTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.061 s <<< FAILURE! -- in MyFirstJUnitJupiterTests
+MyFirstJUnitJupiterTests.TC01 -- Time elapsed: 0.039 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <zvmadhyl> but was: <invalid>
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1199)
+	at MyFirstJUnitJupiterTests.TC01(MyFirstJUnitJupiterTest.java:15)
+
